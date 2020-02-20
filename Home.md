@@ -1,1 +1,1 @@
-Welcome to the heroku-buildpack-princexml wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the heroku-buildpack-princexml wiki!
